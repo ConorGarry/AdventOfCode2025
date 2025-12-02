@@ -27,6 +27,6 @@ class Day01 {
 fun main() {
     with(Day01()) {
         part1(readInput("Day01")).println()
-        part2(readInput("Day01")).println() // 2465, 2670 - too low.
+        part2(readInput("Day01")).println()
     }
 }
